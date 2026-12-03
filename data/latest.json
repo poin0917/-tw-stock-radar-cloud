@@ -1,6 +1,77 @@
 {
-  "generated_at": "2026-12-03 02:10:01",
-  "analyzed_count": 183,
-  "quality_count": 0,
-  "results": []
+  "generated_at": "2026-12-04 06:04:48",
+  "analyzed_count": 182,
+  "quality_count": 2,
+  "results": [
+    {
+      "code": "2404",
+      "ticker": "2404.TW",
+      "name": "漢唐",
+      "market": "上市",
+      "score": 72,
+      "grade": "B級觀察",
+      "close": 1010.0,
+      "entry_low": 994.85,
+      "entry_high": 1020.1,
+      "stop": 934.85,
+      "resistance": 1070.6,
+      "win_rate": 65.1,
+      "signals": 63,
+      "avg_return": 7.21,
+      "daily_score": 38,
+      "score_60m": 21,
+      "reasons": [
+        "站上MA10",
+        "MA10上彎",
+        "MACD轉強",
+        "J值上彎",
+        "60分K站上MA10",
+        "60分K MA10上彎",
+        "60分K MACD轉強",
+        "60分K綠柱縮短",
+        "60分K J值上彎"
+      ],
+      "risks": [
+        "暫無明顯警訊"
+      ],
+      "avg_value_m": 1205.6
+    },
+    {
+      "code": "2316",
+      "ticker": "2316.TW",
+      "name": "楠梓電",
+      "market": "上市",
+      "score": 70,
+      "grade": "B級觀察",
+      "close": 134.5,
+      "entry_low": 132.48,
+      "entry_high": 135.84,
+      "stop": 113.34,
+      "resistance": 142.57,
+      "win_rate": 50.0,
+      "signals": 42,
+      "avg_return": 7.16,
+      "daily_score": 42,
+      "score_60m": 20,
+      "reasons": [
+        "站上MA10",
+        "MA10>MA20",
+        "MA10上彎",
+        "MACD轉強",
+        "J值上彎",
+        "量能健康",
+        "價漲量增",
+        "量縮後回溫",
+        "60分K站上MA10",
+        "60分K MA10>MA20",
+        "60分K MA10上彎",
+        "60分K MACD轉強"
+      ],
+      "risks": [
+        "短線乖離過大",
+        "J值過熱"
+      ],
+      "avg_value_m": 547.0
+    }
+  ]
 }
