@@ -1,39 +1,6 @@
 {
-  "generated_at": "2026-12-04 19:31:13",
-  "analyzed_count": 178,
-  "quality_count": 1,
-  "results": [
-    {
-      "code": "2404",
-      "ticker": "2404.TW",
-      "name": "漢唐",
-      "market": "上市",
-      "score": 71,
-      "grade": "B級觀察",
-      "close": 975.0,
-      "entry_low": 960.38,
-      "entry_high": 984.75,
-      "stop": 916.5,
-      "resistance": 1050.0,
-      "win_rate": 66.1,
-      "signals": 62,
-      "avg_return": 7.42,
-      "daily_score": 47,
-      "score_60m": 10,
-      "reasons": [
-        "站上MA10",
-        "MA10>MA20",
-        "MA10上彎",
-        "量能健康",
-        "量縮後回溫",
-        "乖離合理",
-        "60分K MA10>MA20",
-        "60分K MA10上彎"
-      ],
-      "risks": [
-        "暫無明顯警訊"
-      ],
-      "avg_value_m": 1133.5
-    }
-  ]
+  "generated_at": "2026-12-07 12:11:59",
+  "analyzed_count": 174,
+  "quality_count": 0,
+  "results": []
 }
