@@ -1,6 +1,111 @@
 {
-  "generated_at": "2026-12-09 15:38:33",
-  "analyzed_count": 172,
-  "quality_count": 0,
-  "results": []
+  "generated_at": "2026-12-10 19:14:57",
+  "analyzed_count": 170,
+  "quality_count": 3,
+  "results": [
+    {
+      "code": "2468",
+      "ticker": "2468.TW",
+      "name": "華經",
+      "market": "上市",
+      "score": 85,
+      "grade": "A+主選",
+      "close": 73.5,
+      "entry_low": 72.4,
+      "entry_high": 74.23,
+      "stop": 69.09,
+      "resistance": 83.2,
+      "win_rate": 42.9,
+      "signals": 7,
+      "avg_return": 13.09,
+      "daily_score": 64,
+      "score_60m": 21,
+      "reasons": [
+        "站上MA10",
+        "MA10>MA20",
+        "MA20>MA60",
+        "MA10上彎",
+        "MACD轉強",
+        "MACD綠柱縮短",
+        "J值上彎",
+        "J值低檔轉強",
+        "量能健康",
+        "乖離合理",
+        "60分K站上MA10",
+        "60分K MA10上彎"
+      ],
+      "risks": [
+        "暫無明顯警訊"
+      ],
+      "avg_value_m": 3019.1
+    },
+    {
+      "code": "2313",
+      "ticker": "2313.TW",
+      "name": "華通",
+      "market": "上市",
+      "score": 76,
+      "grade": "B級觀察",
+      "close": 226.0,
+      "entry_low": 222.61,
+      "entry_high": 228.26,
+      "stop": 195.32,
+      "resistance": 240.5,
+      "win_rate": 51.8,
+      "signals": 56,
+      "avg_return": 4.29,
+      "daily_score": 43,
+      "score_60m": 24,
+      "reasons": [
+        "站上MA10",
+        "MA10>MA20",
+        "MA10上彎",
+        "J值上彎",
+        "量縮後回溫",
+        "乖離合理",
+        "60分K站上MA10",
+        "60分K MA10>MA20",
+        "60分K MA10上彎",
+        "60分K MACD轉強",
+        "60分K J值上彎"
+      ],
+      "risks": [
+        "暫無明顯警訊"
+      ],
+      "avg_value_m": 7111.2
+    },
+    {
+      "code": "2316",
+      "ticker": "2316.TW",
+      "name": "楠梓電",
+      "market": "上市",
+      "score": 73,
+      "grade": "B級觀察",
+      "close": 135.0,
+      "entry_low": 132.97,
+      "entry_high": 136.35,
+      "stop": 116.06,
+      "resistance": 143.1,
+      "win_rate": 50.0,
+      "signals": 42,
+      "avg_return": 7.16,
+      "daily_score": 50,
+      "score_60m": 15,
+      "reasons": [
+        "站上MA10",
+        "MA10>MA20",
+        "MA10上彎",
+        "MACD轉強",
+        "J值上彎",
+        "J值低檔轉強",
+        "60分K站上MA10",
+        "60分K MA10>MA20",
+        "60分K MA10上彎"
+      ],
+      "risks": [
+        "暫無明顯警訊"
+      ],
+      "avg_value_m": 587.4
+    }
+  ]
 }
