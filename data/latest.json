@@ -1,42 +1,78 @@
 {
-  "generated_at": "2026-12-16 00:43:36",
-  "analyzed_count": 167,
-  "quality_count": 1,
+  "generated_at": "2026-12-16 18:10:55",
+  "analyzed_count": 164,
+  "quality_count": 2,
   "results": [
     {
-      "code": "2468",
-      "ticker": "2468.TW",
-      "name": "華經",
+      "code": "2254",
+      "ticker": "2254.TW",
+      "name": "巨鎧精密-創",
       "market": "上市",
-      "score": 69,
-      "grade": "B級觀察",
-      "close": 72.3,
-      "entry_low": 71.86,
-      "entry_high": 73.02,
-      "stop": 67.96,
-      "resistance": 83.2,
+      "score": 98,
+      "grade": "A級主選",
+      "close": 129.5,
+      "entry_low": 127.56,
+      "entry_high": 130.79,
+      "stop": 116.25,
+      "resistance": 137.27,
       "win_rate": 50.0,
-      "signals": 8,
-      "avg_return": 12.48,
-      "daily_score": 51,
-      "score_60m": 15,
+      "signals": 46,
+      "avg_return": 8.96,
+      "daily_score": 71,
+      "score_60m": 19,
       "reasons": [
         "站上MA10",
         "MA10>MA20",
         "MA20>MA60",
         "MA10上彎",
         "MACD轉強",
-        "MACD綠柱縮短",
+        "J值上彎",
         "量能健康",
-        "乖離合理",
+        "量縮後回溫",
+        "突破20日高",
+        "突破60日高",
         "60分K站上MA10",
-        "60分K MA10>MA20",
-        "60分K MA10上彎"
+        "60分K MA10>MA20"
       ],
       "risks": [
         "暫無明顯警訊"
       ],
-      "avg_value_m": 3236.9
+      "avg_value_m": 327.6
+    },
+    {
+      "code": "2383",
+      "ticker": "2383.TW",
+      "name": "台光電",
+      "market": "上市",
+      "score": 75,
+      "grade": "B級觀察",
+      "close": 3775.0,
+      "entry_low": 3953.0,
+      "entry_high": 3812.75,
+      "stop": 3548.5,
+      "resistance": 4815.0,
+      "win_rate": 51.9,
+      "signals": 79,
+      "avg_return": 5.33,
+      "daily_score": 49,
+      "score_60m": 17,
+      "reasons": [
+        "MA10>MA20",
+        "MACD轉強",
+        "J值上彎",
+        "J值低檔轉強",
+        "量能健康",
+        "價漲量增",
+        "量縮後回溫",
+        "60分K站上MA10",
+        "60分K MA10上彎",
+        "60分K MACD轉強",
+        "60分K J值上彎"
+      ],
+      "risks": [
+        "暫無明顯警訊"
+      ],
+      "avg_value_m": 18981.6
     }
   ]
 }
