@@ -1,78 +1,109 @@
 {
-  "generated_at": "2026-12-16 18:10:55",
-  "analyzed_count": 164,
-  "quality_count": 2,
+  "generated_at": "2026-12-17 11:13:13",
+  "analyzed_count": 161,
+  "quality_count": 3,
   "results": [
     {
       "code": "2254",
       "ticker": "2254.TW",
       "name": "巨鎧精密-創",
       "market": "上市",
-      "score": 98,
+      "score": 86,
       "grade": "A級主選",
-      "close": 129.5,
-      "entry_low": 127.56,
-      "entry_high": 130.79,
-      "stop": 116.25,
-      "resistance": 137.27,
-      "win_rate": 50.0,
-      "signals": 46,
-      "avg_return": 8.96,
-      "daily_score": 71,
-      "score_60m": 19,
+      "close": 131.0,
+      "entry_low": 129.03,
+      "entry_high": 132.31,
+      "stop": 117.3,
+      "resistance": 138.86,
+      "win_rate": 51.1,
+      "signals": 47,
+      "avg_return": 9.1,
+      "daily_score": 58,
+      "score_60m": 20,
       "reasons": [
         "站上MA10",
         "MA10>MA20",
         "MA20>MA60",
         "MA10上彎",
         "MACD轉強",
-        "J值上彎",
-        "量能健康",
-        "量縮後回溫",
         "突破20日高",
         "突破60日高",
         "60分K站上MA10",
-        "60分K MA10>MA20"
+        "60分K MA10>MA20",
+        "60分K MA10上彎",
+        "60分K MACD轉強"
       ],
       "risks": [
         "暫無明顯警訊"
       ],
-      "avg_value_m": 327.6
+      "avg_value_m": 317.4
     },
     {
       "code": "2383",
       "ticker": "2383.TW",
       "name": "台光電",
       "market": "上市",
-      "score": 75,
-      "grade": "B級觀察",
-      "close": 3775.0,
-      "entry_low": 3953.0,
-      "entry_high": 3812.75,
-      "stop": 3548.5,
+      "score": 84,
+      "grade": "A級主選",
+      "close": 4015.0,
+      "entry_low": 3954.78,
+      "entry_high": 4055.15,
+      "stop": 3774.1,
       "resistance": 4815.0,
       "win_rate": 51.9,
       "signals": 79,
       "avg_return": 5.33,
-      "daily_score": 49,
-      "score_60m": 17,
+      "daily_score": 55,
+      "score_60m": 20,
       "reasons": [
+        "站上MA10",
         "MA10>MA20",
         "MACD轉強",
         "J值上彎",
         "J值低檔轉強",
-        "量能健康",
-        "價漲量增",
-        "量縮後回溫",
+        "乖離合理",
         "60分K站上MA10",
+        "60分K MA10>MA20",
         "60分K MA10上彎",
-        "60分K MACD轉強",
-        "60分K J值上彎"
+        "60分K MACD轉強"
       ],
       "risks": [
         "暫無明顯警訊"
       ],
-      "avg_value_m": 18981.6
+      "avg_value_m": 18952.5
+    },
+    {
+      "code": "2316",
+      "ticker": "2316.TW",
+      "name": "楠梓電",
+      "market": "上市",
+      "score": 70,
+      "grade": "B級觀察",
+      "close": 125.0,
+      "entry_low": 124.3,
+      "entry_high": 126.25,
+      "stop": 117.5,
+      "resistance": 141.5,
+      "win_rate": 50.0,
+      "signals": 42,
+      "avg_return": 7.16,
+      "daily_score": 49,
+      "score_60m": 13,
+      "reasons": [
+        "站上MA10",
+        "MA10>MA20",
+        "MACD轉強",
+        "J值上彎",
+        "J值低檔轉強",
+        "乖離合理",
+        "60分K站上MA10",
+        "60分K MA10上彎",
+        "60分K MACD轉強"
+      ],
+      "risks": [
+        "暫無明顯警訊"
+      ],
+      "avg_value_m": 645.5
     }
   ]
 }
