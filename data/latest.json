@@ -1,141 +1,142 @@
 {
-  "generated_at": "2026-12-18 10:09:01",
-  "analyzed_count": 160,
+  "generated_at": "2026-12-21 09:59:44",
+  "analyzed_count": 161,
   "quality_count": 4,
   "results": [
+    {
+      "code": "2316",
+      "ticker": "2316.TW",
+      "name": "楠梓電",
+      "market": "上市",
+      "score": 84,
+      "grade": "A級主選",
+      "close": 133.0,
+      "entry_low": 131.0,
+      "entry_high": 134.33,
+      "stop": 122.72,
+      "resistance": 141.5,
+      "win_rate": 50.0,
+      "signals": 42,
+      "avg_return": 7.16,
+      "daily_score": 52,
+      "score_60m": 24,
+      "reasons": [
+        "站上MA10",
+        "MA10>MA20",
+        "MA10上彎",
+        "MACD轉強",
+        "J值上彎",
+        "J值低檔轉強",
+        "60分K站上MA10",
+        "60分K MA10>MA20",
+        "60分K MA10上彎",
+        "60分K MACD轉強",
+        "60分K J值上彎"
+      ],
+      "risks": [
+        "暫無明顯警訊"
+      ],
+      "avg_value_m": 665.1
+    },
     {
       "code": "2254",
       "ticker": "2254.TW",
       "name": "巨鎧精密-創",
       "market": "上市",
-      "score": 97,
+      "score": 81,
       "grade": "A級主選",
-      "close": 133.0,
-      "entry_low": 131.0,
-      "entry_high": 134.33,
-      "stop": 118.47,
-      "resistance": 140.98,
-      "win_rate": 52.1,
-      "signals": 48,
-      "avg_return": 9.26,
-      "daily_score": 64,
-      "score_60m": 24,
+      "close": 133.5,
+      "entry_low": 131.5,
+      "entry_high": 134.84,
+      "stop": 119.62,
+      "resistance": 141.51,
+      "win_rate": 53.1,
+      "signals": 49,
+      "avg_return": 9.4,
+      "daily_score": 53,
+      "score_60m": 19,
       "reasons": [
         "站上MA10",
         "MA10>MA20",
         "MA20>MA60",
         "MA10上彎",
-        "MACD轉強",
         "J值上彎",
-        "突破20日高",
-        "突破60日高",
+        "乖離合理",
         "60分K站上MA10",
         "60分K MA10>MA20",
         "60分K MA10上彎",
-        "60分K MACD轉強"
+        "60分K J值上彎"
       ],
       "risks": [
         "暫無明顯警訊"
       ],
-      "avg_value_m": 311.1
+      "avg_value_m": 309.4
+    },
+    {
+      "code": "2308",
+      "ticker": "2308.TW",
+      "name": "台達電",
+      "market": "上市",
+      "score": 70,
+      "grade": "B級觀察",
+      "close": 1090.0,
+      "entry_low": 1073.65,
+      "entry_high": 1100.9,
+      "stop": 1024.6,
+      "resistance": 1305.0,
+      "win_rate": 60.6,
+      "signals": 71,
+      "avg_return": 6.17,
+      "daily_score": 34,
+      "score_60m": 24,
+      "reasons": [
+        "站上MA10",
+        "MA10上彎",
+        "MACD轉強",
+        "J值上彎",
+        "60分K站上MA10",
+        "60分K MA10>MA20",
+        "60分K MA10上彎",
+        "60分K MACD轉強",
+        "60分K J值上彎"
+      ],
+      "risks": [
+        "暫無明顯警訊"
+      ],
+      "avg_value_m": 17306.8
     },
     {
       "code": "2404",
       "ticker": "2404.TW",
       "name": "漢唐",
       "market": "上市",
-      "score": 79,
-      "grade": "A級主選",
+      "score": 69,
+      "grade": "B級觀察",
       "close": 927.0,
       "entry_low": 913.1,
       "entry_high": 936.27,
       "stop": 871.38,
       "resistance": 1040.0,
-      "win_rate": 67.2,
-      "signals": 61,
-      "avg_return": 7.54,
-      "daily_score": 45,
-      "score_60m": 20,
+      "win_rate": 66.7,
+      "signals": 60,
+      "avg_return": 7.37,
+      "daily_score": 31,
+      "score_60m": 24,
       "reasons": [
         "站上MA10",
-        "MACD轉強",
-        "J值上彎",
-        "J值低檔轉強",
-        "乖離合理",
-        "60分K站上MA10",
-        "60分K MA10>MA20",
-        "60分K MA10上彎",
-        "60分K MACD轉強"
-      ],
-      "risks": [
-        "暫無明顯警訊"
-      ],
-      "avg_value_m": 971.4
-    },
-    {
-      "code": "2316",
-      "ticker": "2316.TW",
-      "name": "楠梓電",
-      "market": "上市",
-      "score": 75,
-      "grade": "B級觀察",
-      "close": 126.5,
-      "entry_low": 124.6,
-      "entry_high": 127.77,
-      "stop": 118.91,
-      "resistance": 141.5,
-      "win_rate": 50.0,
-      "signals": 42,
-      "avg_return": 7.16,
-      "daily_score": 47,
-      "score_60m": 20,
-      "reasons": [
-        "站上MA10",
-        "MA10>MA20",
         "MACD轉強",
         "J值上彎",
         "乖離合理",
         "60分K站上MA10",
         "60分K MA10>MA20",
         "60分K MA10上彎",
-        "60分K MACD轉強"
+        "60分K MACD轉強",
+        "60分K J值上彎"
       ],
       "risks": [
-        "暫無明顯警訊"
+        "跌破MA20"
       ],
-      "avg_value_m": 651.7
-    },
-    {
-      "code": "2344",
-      "ticker": "2344.TW",
-      "name": "華邦電",
-      "market": "上市",
-      "score": 69,
-      "grade": "B級觀察",
-      "close": 107.5,
-      "entry_low": 105.89,
-      "entry_high": 108.58,
-      "stop": 101.05,
-      "resistance": 128.0,
-      "win_rate": 53.2,
-      "signals": 47,
-      "avg_return": 9.49,
-      "daily_score": 45,
-      "score_60m": 15,
-      "reasons": [
-        "站上MA10",
-        "MACD轉強",
-        "J值上彎",
-        "量能健康",
-        "乖離合理",
-        "60分K站上MA10",
-        "60分K MA10>MA20",
-        "60分K MA10上彎"
-      ],
-      "risks": [
-        "暫無明顯警訊"
-      ],
-      "avg_value_m": 7609.5
+      "avg_value_m": 944.3
     }
   ]
 }
